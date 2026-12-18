@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07583f" />
+  <meta name="description" content="BAHA STOR - كل ما تحتاجه في مكان واحد" />
+  <title>BAHA STOR | كل ما تحتاجه في مكان واحد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-strip">🚚 توصيل سريع <span>•</span> 💳 الدفع عند الاستلام <span>•</span> ↩️ إرجاع سهل</div>
+  <header class="header">
+    <button class="icon-btn menu-btn" aria-label="القائمة" id="menuToggle">☰</button>
+    <a class="brand" href="#"><span class="bag-logo">🛍️</span><span>BAHA <b>STOR</b></span></a>
+    <div class="header-actions">
+      <button class="icon-btn cart-open" aria-label="السلة" id="cartOpen">🛒<i id="cartCount">0</i></button>
+      <button class="icon-btn" aria-label="بحث" id="searchToggle">⌕</button>
+    </div>
+  </header>
+
+  <div class="search-wrap" id="searchWrap">
+    <input id="searchInput" type="search" placeholder="قلب على شي منتوج..." />
+  </div>
+
+  <main>
+    <section class="hero" aria-label="عرض BAHA STOR">
+      <div class="hero-copy">
+        <span class="hero-kicker">مرحبا بكم في</span>
+        <h1>BAHA STOR</h1>
+        <h2>كل ما تحتاجه في مكان واحد</h2>
+        <p>عروض حصرية تصل حتى 50% خصم</p>
+        <a href="#products" class="shop-btn">تسوق الآن <span>←</span></a>
+      </div>
+      <div class="hero-decor decor-one">🪞</div>
+      <div class="hero-decor decor-two">💨</div>
+      <div class="hero-decor decor-three">🧺</div>
+      <div class="hero-dots"><span></span><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="section-head" id="products">
+      <a href="#products" class="view-all">عرض الكل ‹</a>
+      <h2>🔥 منتجات مميزة <span>| Featured Products</span></h2>
+    </section>
+
+    <nav class="categories" id="categories">
+      <button class="category active" data-category="الكل">الكل</button>
+      <button class="category" data-category="المنزل">المنزل</button>
+      <button class="category" data-category="الجمال">الجمال</button>
+      <button class="category" data-category="التنظيم">التنظيم</button>
+      <button class="category" data-category="الإلكترونيات">الإلكترونيات</button>
+    </nav>
+
+    <section class="product-grid" id="productGrid"></section>
+
+    <section class="benefits">
+      <div>🚚 <span>شحن مجاني</span></div>
+      <div>💳 <span>دفع عند الاستلام</span></div>
+      <div>🛡️ <span>ضمان الجودة</span></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a class="nav-item selected" href="#"><span>⌂</span><small>الرئيسية</small></a>
+    <a class="nav-item" href="#categories"><span>▦</span><small>الأقسام</small></a>
+    <button class="nav-item" id="wishlistNav"><span>♡</span><small>المفضلة</small></button>
+    <button class="nav-item" id="accountNav"><span>♙</span><small>حسابي</small></button>
+  </nav>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="panel-head"><h2>سلة المشتريات 🛒</h2><button id="cartClose" class="close-btn">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">السلة ديالك مازال خاوية.</p></div>
+    <div class="cart-total"><span>المجموع</span><strong id="cartTotal">0 DH</strong></div>
+    <button class="checkout-btn" id="checkoutBtn">تأكيد الطلب عبر WhatsApp</button>
+    <p class="checkout-note">الدفع عند الاستلام متوفر</p>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <footer>© 2026 BAHA STOR — جميع الحقوق محفوظة</footer>
+  <script src="script.js"></script>
+</body>
+</html>
